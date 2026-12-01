@@ -58,22 +58,22 @@
   <linearGradient id="ac-fill" x1="0" y1="0" x2="0" y2="1">
     <stop offset="0" stop-color="#FF4FA3" stop-opacity=".35"/><stop offset="1" stop-color="#FF4FA3" stop-opacity="0"/>
   </linearGradient>
-  <polygon points="40,196 40.0,196.0 62.4,196.0 84.8,196.0 107.2,196.0 129.7,196.0 152.1,196.0 174.5,196.0 196.9,196.0 219.3,196.0 241.7,196.0 264.1,196.0 286.6,196.0 309.0,192.1 331.4,170.1 353.8,194.7 376.2,196.0 398.6,188.2 421.0,194.7 443.4,196.0 465.9,190.8 488.3,196.0 510.7,194.7 533.1,190.8 555.5,186.9 577.9,196.0 600.3,196.0 622.8,64.0 645.2,183.1 667.6,196.0 690.0,196.0 690,196" fill="url(#ac-fill)" class="fade" style="animation-delay:.8s"/>
-  <polyline points="40.0,196.0 62.4,196.0 84.8,196.0 107.2,196.0 129.7,196.0 152.1,196.0 174.5,196.0 196.9,196.0 219.3,196.0 241.7,196.0 264.1,196.0 286.6,196.0 309.0,192.1 331.4,170.1 353.8,194.7 376.2,196.0 398.6,188.2 421.0,194.7 443.4,196.0 465.9,190.8 488.3,196.0 510.7,194.7 533.1,190.8 555.5,186.9 577.9,196.0 600.3,196.0 622.8,64.0 645.2,183.1 667.6,196.0 690.0,196.0" fill="none" stroke="url(#ac-pink)" stroke-width="2.4" stroke-linejoin="round"
+  <polygon points="40,196 40.0,196.0 62.4,196.0 84.8,196.0 107.2,196.0 129.7,196.0 152.1,196.0 174.5,196.0 196.9,196.0 219.3,196.0 241.7,196.0 264.1,196.0 286.6,192.1 309.0,170.1 331.4,194.7 353.8,196.0 376.2,188.2 398.6,194.7 421.0,196.0 443.4,190.8 465.9,196.0 488.3,194.7 510.7,190.8 533.1,186.9 555.5,196.0 577.9,196.0 600.3,64.0 622.8,183.1 645.2,196.0 667.6,196.0 690.0,196.0 690,196" fill="url(#ac-fill)" class="fade" style="animation-delay:.8s"/>
+  <polyline points="40.0,196.0 62.4,196.0 84.8,196.0 107.2,196.0 129.7,196.0 152.1,196.0 174.5,196.0 196.9,196.0 219.3,196.0 241.7,196.0 264.1,196.0 286.6,192.1 309.0,170.1 331.4,194.7 353.8,196.0 376.2,188.2 398.6,194.7 421.0,196.0 443.4,190.8 465.9,196.0 488.3,194.7 510.7,190.8 533.1,186.9 555.5,196.0 577.9,196.0 600.3,64.0 622.8,183.1 645.2,196.0 667.6,196.0 690.0,196.0" fill="none" stroke="url(#ac-pink)" stroke-width="2.4" stroke-linejoin="round"
     stroke-dasharray="900" stroke-dashoffset="900" style="animation: draw 1.8s ease-out forwards"/>
-  <circle cx="309.0" cy="192.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.44s"/>
-  <circle cx="331.4" cy="170.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.46s"/>
-  <circle cx="353.8" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.48s"/>
-  <circle cx="398.6" cy="188.2" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.52s"/>
-  <circle cx="421.0" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.54s"/>
-  <circle cx="465.9" cy="190.8" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.58s"/>
-  <circle cx="510.7" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.62s"/>
-  <circle cx="533.1" cy="190.8" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.64s"/>
-  <circle cx="555.5" cy="186.9" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.66s"/>
-  <circle cx="622.8" cy="64.0" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.72s"/>
-  <circle cx="645.2" cy="183.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.74s"/>
-  <text x="40" y="214" class="sm">NOV 01</text>
-  <text x="690" y="214" class="sm" text-anchor="end">NOV 30</text>
+  <circle cx="286.6" cy="192.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.42s"/>
+  <circle cx="309.0" cy="170.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.44s"/>
+  <circle cx="331.4" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.46s"/>
+  <circle cx="376.2" cy="188.2" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.50s"/>
+  <circle cx="398.6" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.52s"/>
+  <circle cx="443.4" cy="190.8" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.56s"/>
+  <circle cx="488.3" cy="194.7" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.60s"/>
+  <circle cx="510.7" cy="190.8" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.62s"/>
+  <circle cx="533.1" cy="186.9" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.64s"/>
+  <circle cx="600.3" cy="64.0" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.70s"/>
+  <circle cx="622.8" cy="183.1" r="2.6" fill="#0A090D" stroke="#E6E6EE" stroke-width="1.4" class="fade" style="animation-delay:1.72s"/>
+  <text x="40" y="214" class="sm">NOV 02</text>
+  <text x="690" y="214" class="sm" text-anchor="end">DEC 01</text>
   <text x="32" y="68" class="sm" text-anchor="end">102</text>
   <text x="32" y="196" class="sm" text-anchor="end">0</text>
   <g class="fade" style="animation-delay:0.40s">
